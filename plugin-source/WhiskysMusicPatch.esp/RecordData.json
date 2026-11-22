@@ -1,0 +1,40 @@
+{
+  "ModKey": "WhiskysMusicPatch.esp",
+  "GameRelease": "Fallout4",
+  "ModHeader": {
+    "Flags": [
+      "Small"
+    ],
+    "Stats": {
+      "Version": 0.95
+    },
+    "Author": "Mator Smash v1.0.2.0",
+    "Description": "Smashed patch:\r\nDLCRobot.esm\r\nDLCworkshop01.esm\r\nDLCCoast.esm\r\nDLCworkshop02.esm\r\nDLCworkshop03.esm\r\nDLCNukaWorld.esm\r\nTrueStormsFO4.esm\r\nTrueStormsFO4-FarHarbor.esp\r\nFaded Glory - Soundtrack Expansion.esp\r\nFallout Suite.esp\r\nNirShor-MusicalLore.esp\r\nRadiantBirdsv05.esp\r\n",
+    "MasterReferences": [
+      {
+        "Master": "Fallout4.esm",
+        "FileSize": 0
+      },
+      {
+        "Master": "DLCCoast.esm",
+        "FileSize": 0
+      },
+      {
+        "Master": "Faded Glory - Soundtrack Expansion.esp",
+        "FileSize": 0
+      },
+      {
+        "Master": "Fallout Suite.esp",
+        "FileSize": 0
+      },
+      {
+        "Master": "NirShor-MusicalLore.esp",
+        "FileSize": 0
+      },
+      {
+        "Master": "Radium.esp",
+        "FileSize": 0
+      }
+    ]
+  }
+}
