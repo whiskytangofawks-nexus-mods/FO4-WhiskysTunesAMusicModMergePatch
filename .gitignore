@@ -5,3 +5,5 @@
 !/plugin-source/
 !/plugin-source/**
 !/Whisky's\ Tunes\ -\ A\ Music\ Mod\ Merge\ Patch.manifest.json
+!/.github/
+!/.github/**
